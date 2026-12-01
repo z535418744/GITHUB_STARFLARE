@@ -1,4 +1,4 @@
-# STARFLARE 星火榜
+# GITHUB_STARFLARE · STARFLARE 星火榜
 
 全 GitHub **日维度**爆火双栏页：
 
